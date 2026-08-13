@@ -1,0 +1,20 @@
+body {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    width: 65%;
+    line-height: 1.6;
+}
+
+img {
+    position: absolute;
+    right: 50px;
+    top: 150px;
+    width: 300px;
+    height: auto;
+}
+body {
+    background-color: aqua;
+}
